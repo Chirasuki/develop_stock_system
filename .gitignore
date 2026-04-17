@@ -1,0 +1,13 @@
+# upload images
+mem_img/
+p_img/
+
+# dangerous
+*.exe
+
+# system
+.DS_Store
+Thumbs.db
+
+# config
+.env
