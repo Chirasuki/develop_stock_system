@@ -73,61 +73,61 @@ Password: admin
 ## 📸 Screenshots
 
 ### 🔐 Login
-![Login](./screenshots/Page%20Login.png)
+![Login](docs/Page%20Login.png)
 
 ---
 
 ### 📊 Dashboard
-![Dashboard](./screenshots/Dashboard%20Top%205%20best%20sellers.png)
+![Dashboard](docs/Dashboard%20Top%205%20best%20sellers.png)
 
 ---
 
 ## 👤 Member Management
 ### Member List
-![CRUD Member](./screenshots/CRUD%20Member.png)
+![CRUD Member](docs/CRUD%20Member.png)
 
 ### Add Member
-![Add Member](./screenshots/Add%20Member.png)
+![Add Member](docs/Add%20Member.png)
 
 ---
 
 ## 🗂️ Product Type
 ### Add Type
-![Add Type](./screenshots/Add%20Type.png)
+![Add Type](docs/Add%20Type.png)
 
 ### Search Type
-![Search Type](./screenshots/Search%20Type.png)
+![Search Type](docs/Search%20Type.png)
 
 ---
 
 ## 📦 Product Management
 ### Product List
-![Product](./screenshots/CRUD%20Product.png)
+![Product](docs/CRUD%20Product.png)
 
 ### Add Product
-![Add Product](./screenshots/Add%20Product.png)
+![Add Product](docs/Add%20Product.png)
 
 ### Search Product
-![Search Product](./screenshots/Search%20Product.png)
+![Search Product](docs/Search%20Product.png)
 
 ---
 
 ## 🛒 POS (Selling System)
-![POS](./screenshots/Manage%20Product%20in%20Stock.png)
+![POS](docs/Manage%20Product%20in%20Stock.png)
 
 ---
 
 ## 🧾 Order & Receipt
 ### Receipt Detail
-![Receipt](./screenshots/Prict%20Slipt.png)
+![Receipt](docs/Prict%20Slipt.png)
 
 ### Product Slip List
-![Product Slip](./screenshots/Product%20slip.png)
+![Product Slip](docs/Product%20slip.png)
 
 ### Search Slip
-![Search Slip](./screenshots/Search%20Slip.png)
+![Search Slip](docs/Search%20Slip.png)
 
 ---
 
 ## 👤 User Profile
-![Profile](./screenshots/Edit%20Profile.png)
+![Profile](docs/Edit%20Profile.png)
