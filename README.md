@@ -1,4 +1,5 @@
 Develop Stock System
+
 📌 Overview
 
 Develop Stock System is a web-based inventory and sales management system built using PHP, MySQL, Bootstrap, jQuery, HTML, and CSS.
